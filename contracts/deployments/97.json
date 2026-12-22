@@ -1,0 +1,9 @@
+{
+  "chainId": 97,
+  "deployBlock": 149947549,
+  "hiddenCovers": [1],
+  "mockProofs": false,
+  "rainCheck": "0x3978FE857bB1121d65dD919394C4C859fA8D3310",
+  "settleDelay": 3600,
+  "verifier": "0x980201a11a460bE5213d75b708200C9A79BEf35B"
+}

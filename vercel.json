@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm install --ignore-scripts",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/config.js": { "maxDuration": 10, "includeFiles": "contracts/deployments/**" },
+    "api/proof.js": {
+      "maxDuration": 60,
+      "memory": 1024,
+      "includeFiles": "{contracts/deployments/**,node_modules/@primuslabs/zktls-core-sdk/dist/**}"
+    }
+  }
+}

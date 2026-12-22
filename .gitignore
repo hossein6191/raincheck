@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.vercel/
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+# macOS AppleDouble files on exFAT drives
+._*
+.DS_Store
+# local anvil deployments change every run
+contracts/deployments/31337.json
+contracts/lib/
+last-proof.json
